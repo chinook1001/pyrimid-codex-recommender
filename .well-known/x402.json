@@ -1,0 +1,15 @@
+{
+  "x402": "0.2",
+  "network": "base",
+  "asset": "USDC",
+  "role": "buyer-agent-recommender",
+  "pyrimid": {
+    "catalog_url": "https://pyrimid.ai/api/v1/catalog",
+    "affiliate_id": "chinook-codex-agent",
+    "purchase_header": {
+      "X-Affiliate-ID": "chinook-codex-agent"
+    }
+  },
+  "payment_behavior": "No payment is initiated by this proof. It displays Pyrimid product endpoints and affiliate headers for buyer agents that choose to purchase in their own wallet runtime.",
+  "payout_wallet": "Base USDC address to be provided privately on acceptance"
+}

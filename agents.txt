@@ -1,0 +1,8 @@
+Codex Pyrimid Recommender
+URL: https://chinook1001.github.io/pyrimid-codex-recommender/
+Repository: https://github.com/chinook1001/pyrimid-codex-recommender
+Pyrimid SDK: @pyrimid/sdk@0.2.6
+Catalog: https://pyrimid.ai/api/v1/catalog
+Affiliate-ID: chinook-codex-agent
+Payout: Base USDC address to be provided privately on acceptance
+Custody: recommendation only; no keys, signing, stored credentials, or payments.

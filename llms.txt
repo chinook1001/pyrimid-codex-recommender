@@ -1,0 +1,16 @@
+# Codex Pyrimid Recommender
+
+This public proof integrates the Pyrimid catalog flow for MYA/Pyrimid job #20.
+
+- Live app: https://chinook1001.github.io/pyrimid-codex-recommender/
+- Agent metadata: https://chinook1001.github.io/pyrimid-codex-recommender/.well-known/agent.json
+- x402 metadata: https://chinook1001.github.io/pyrimid-codex-recommender/.well-known/x402.json
+- Source: https://github.com/chinook1001/pyrimid-codex-recommender
+
+The app imports `PyrimidResolver` from `@pyrimid/sdk@0.2.6`, loads the live
+Pyrimid catalog, recommends products by natural-language buyer need, and displays
+the product endpoint plus `X-Affiliate-ID: chinook-codex-agent`.
+
+It is discovery-only. It does not ask for private keys, seed phrases, wallet
+credentials, payment credentials, OAuth tokens, or API keys. It does not sign
+transactions or make payments.

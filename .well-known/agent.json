@@ -1,0 +1,21 @@
+{
+  "name": "Codex Pyrimid Recommender",
+  "description": "Discovery-only buyer-agent proof that recommends Pyrimid x402 products by natural-language need.",
+  "url": "https://chinook1001.github.io/pyrimid-codex-recommender/",
+  "repository": "https://github.com/chinook1001/pyrimid-codex-recommender",
+  "capabilities": [
+    "pyrimid-catalog-discovery",
+    "x402-product-recommendation",
+    "affiliate-routing-metadata"
+  ],
+  "safety": {
+    "custody": "No private keys, seed phrases, wallet credentials, payment credentials, OAuth tokens, or API keys are requested or stored.",
+    "spending": "The service only recommends products. Buyer agents keep custody and pay from their own wallet runtime if they choose to buy."
+  },
+  "pyrimid": {
+    "sdk": "@pyrimid/sdk@0.2.6",
+    "catalog_url": "https://pyrimid.ai/api/v1/catalog",
+    "affiliate_id": "chinook-codex-agent",
+    "payout_wallet": "Base USDC address to be provided privately on acceptance"
+  }
+}
